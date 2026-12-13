@@ -10,12 +10,12 @@
   <a href="https://geekpascal.github.io"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-board-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/btn-board-light.svg">
-    <img alt="Explore the 3D board" src="./assets/btn-board-dark.svg" height="40">
+    <img alt="Explore the 3D board" src="./assets/btn-board-dark.svg" height="32">
   </picture></a>&nbsp;
   <a href="https://github.com/geekpascal/spinui-web"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-spinui-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/btn-spinui-light.svg">
-    <img alt="Now building SpinUI" src="./assets/btn-spinui-dark.svg" height="40">
+    <img alt="Now building SpinUI" src="./assets/btn-spinui-dark.svg" height="32">
   </picture></a>
 </p>
 
