@@ -13,12 +13,9 @@
 
 ### `> whoami`
 
-I'm **Victor Pascal Dike**, a full-stack AI engineer and technical founder. I build production software end to end, from architecture to deployment.
+I'm **Victor Pascal Dike**, a full-stack AI engineer. I build software from start to finish, from the first design to deployment, and I've shipped products in e-commerce, marketing automation, electric-vehicle infrastructure and AI hiring. Most of my work is in Python, TypeScript, React and Next.js.
 
-- **Shipped:** e-commerce, marketing automation, EV infrastructure and AI talent platforms
-- **Build with:** Python, TypeScript, React, Next.js and modern cloud pipelines
-- **Community:** I run hands-on AI workshops and build event platforms for large crowds
-- **More:** [pascal.skmrt.com](https://pascal.skmrt.com) · [vipascal99@gmail.com](mailto:vipascal99@gmail.com)
+Outside of client work, I run hands-on AI workshops and build platforms for large events. See more of my work at [pascal.skmrt.com](https://pascal.skmrt.com), or email me at [vipascal99@gmail.com](mailto:vipascal99@gmail.com).
 
 ### `> cat stack.txt`
 
@@ -28,4 +25,4 @@ I'm **Victor Pascal Dike**, a full-stack AI engineer and technical founder. I bu
   </a>
 </p>
 
-<sub>⎓ Signals routed through copper. The board above is CSS-animated SVG; click it for the real three.js version.</sub>
+<sub>The banner above is an animated image. Click it to open the interactive 3D version.</sub>
