@@ -1,4 +1,4 @@
-<a href="https://ihenkwaba.me">
+<a href="https://geekpascal.github.io">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/circuit-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/circuit-light.svg">
@@ -7,7 +7,7 @@
 </a>
 
 <p align="center">
-  <a href="https://ihenkwaba.me"><img alt="Enter the 3D board" src="https://img.shields.io/badge/enter_the_3D_board-%E2%86%92-3DFFB4?style=for-the-badge&labelColor=0C1F17"></a>
+  <a href="https://geekpascal.github.io"><img alt="Enter the 3D board" src="https://img.shields.io/badge/enter_the_3D_board-%E2%86%92-3DFFB4?style=for-the-badge&labelColor=0C1F17"></a>
   <a href="https://github.com/geekpascal/spinui-web"><img alt="SpinUI" src="https://img.shields.io/badge/building-SpinUI-E8A33D?style=for-the-badge&labelColor=0C1F17"></a>
 </p>
 
