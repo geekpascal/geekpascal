@@ -21,7 +21,7 @@
 
 ### `> whoami`
 
-I'm **Victor Pascal Dike**, a full-stack AI engineer. I build software from start to finish, from the first design to deployment, and I've shipped products in e-commerce, marketing automation, electric-vehicle infrastructure and AI hiring. Most of my work is in Python, TypeScript, React and Next.js.
+I'm **Victor Pascal Dike**, a full-stack AI engineer. I take products from idea to launch and have shipped work across e-commerce, marketing automation, EV infrastructure and AI recruiting, mostly with Python, TypeScript, React and Next.js.
 
 Outside of client work, I run hands-on AI workshops and build platforms for large events. See more of my work at [pascal.skmrt.com](https://pascal.skmrt.com), or email me at [vipascal99@gmail.com](mailto:vipascal99@gmail.com).
 
