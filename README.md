@@ -15,14 +15,6 @@
 
 Hi 👋, I'm **Victor Pascal Dike**, an Electronics & Computer Engineer and full-stack AI engineer. I like building things from the circuit up: firmware and signals at one end, agents and products at the other. I keep learning and contributing to communities along the way.
 
-### `> ls ./projects`
-
-| Chip | What it does |
-| :-- | :-- |
-| ⚡ **[spinui-web](https://github.com/geekpascal/spinui-web)** | An open-source coding agent for your terminal and browser. Describe it, SpinUI plans, writes, runs and shows it. `Go` |
-| 💊 **[medpharm-releases](https://github.com/geekpascal/medpharm-releases)** | MedPharm, a pharmacy point-of-sale and inventory app with barcode sales, retail/wholesale pricing, receipts and reports. `Windows` |
-| 📡 **[pathloss-app-using-older-models](https://github.com/geekpascal/pathloss-app-using-older-models)** | Predicting path loss with the ECC-33, SUI and Okumura-Hata propagation models. `Python` |
-
 ### `> cat stack.txt`
 
 <p align="left">
