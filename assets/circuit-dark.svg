@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Victor Pascal Dike, full-stack AI engineer: an animated circuit board">
+<style>
+.bg{fill:#07130E}.board{fill:#0C1F17}.dot{fill:#143A2B}
+.tr{fill:none;stroke:#E8A33D;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;opacity:.45}
+.sg{fill:none;stroke:#3DFFB4;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:8 100;stroke-dashoffset:8;animation:flow 3.6s linear infinite}
+.pad{fill:#E8A33D}.hole{fill:#07130E}
+.silk{fill:#7D8F86;font:600 11px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:2px}
+.chipS{fill:#000;opacity:.55}.chip{fill:#0A0F0D;stroke:#2A3B33;stroke-width:1.5}.chipTop{fill:url(#sheen)}
+.pin{fill:#C9CFCC}
+.name{fill:#E6EDF3;font:700 20px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:2px}
+.tag{fill:#3DFFB4;font:500 15px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.cover{fill:#0D1311;animation:type 7s steps(26) infinite}
+.cur{fill:#3DFFB4;animation:blink 1s steps(1) infinite}
+.led{fill:#3DFFB4;animation:blink 1.6s steps(1) infinite}
+.comp{fill:#1E2B25}.compEnd{fill:#C9CFCC}
+.d1{animation-delay:-.4s}.d2{animation-delay:-1.1s}.d3{animation-delay:-1.9s}.d4{animation-delay:-2.6s}.d5{animation-delay:-3.1s}
+@keyframes flow{to{stroke-dashoffset:-100}}
+@keyframes type{0%{transform:translateX(0)}55%,100%{transform:translateX(260px)}}
+@keyframes blink{50%{opacity:.15}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.cover{transform:translateX(260px)}.sg{stroke-dasharray:none;opacity:.25}}
+</style>
+<defs>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.2" class="dot"/></pattern>
+<linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".09"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<filter id="glow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect class="bg" width="1200" height="360"/>
+<rect class="board" x="6" y="6" width="1188" height="348" rx="18"/>
+<rect x="6" y="6" width="1188" height="348" rx="18" fill="url(#grid)"/>
+<g id="traces">
+<path class="tr" d="M30 60H200L260 120H400L420 140H450"/>
+<path class="tr" d="M30 165H450"/>
+<path class="tr" d="M30 260H180L240 200H400L410 190H450"/>
+<path class="tr" d="M120 335V300L160 260H360L405 215H450"/>
+<path class="tr" d="M1170 60H1000L940 120H800L780 140H750"/>
+<path class="tr" d="M1170 165H750"/>
+<path class="tr" d="M1170 260H1020L960 200H800L790 190H750"/>
+<path class="tr" d="M1080 335V300L1040 260H840L795 215H750"/>
+<path class="tr" d="M300 25H490L520 55V110"/>
+<path class="tr" d="M600 25V110"/>
+<path class="tr" d="M900 25H710L680 55V110"/>
+<path class="tr" d="M300 335H490L520 305V250"/>
+<path class="tr" d="M600 335V250"/>
+<path class="tr" d="M900 335H710L680 305V250"/>
+</g>
+<g filter="url(#glow)">
+<path class="sg" pathLength="100" d="M30 60H200L260 120H400L420 140H450"/>
+<path class="sg d2" pathLength="100" d="M30 165H450"/>
+<path class="sg d4" pathLength="100" d="M30 260H180L240 200H400L410 190H450"/>
+<path class="sg d1" pathLength="100" d="M120 335V300L160 260H360L405 215H450"/>
+<path class="sg d3" pathLength="100" d="M1170 60H1000L940 120H800L780 140H750"/>
+<path class="sg d5" pathLength="100" d="M1170 165H750"/>
+<path class="sg d1" pathLength="100" d="M1170 260H1020L960 200H800L790 190H750"/>
+<path class="sg d2" pathLength="100" d="M1080 335V300L1040 260H840L795 215H750"/>
+<path class="sg d4" pathLength="100" d="M300 25H490L520 55V110"/>
+<path class="sg d5" pathLength="100" d="M600 25V110"/>
+<path class="sg d3" pathLength="100" d="M900 335H710L680 305V250"/>
+<path class="sg" pathLength="100" d="M300 335H490L520 305V250"/>
+</g>
+<g id="pads">
+<circle class="pad" cx="30" cy="60" r="7"/><circle class="hole" cx="30" cy="60" r="3"/>
+<circle class="pad" cx="30" cy="165" r="7"/><circle class="hole" cx="30" cy="165" r="3"/>
+<circle class="pad" cx="30" cy="260" r="7"/><circle class="hole" cx="30" cy="260" r="3"/>
+<circle class="pad" cx="120" cy="335" r="7"/><circle class="hole" cx="120" cy="335" r="3"/>
+<circle class="pad" cx="1170" cy="60" r="7"/><circle class="hole" cx="1170" cy="60" r="3"/>
+<circle class="pad" cx="1170" cy="165" r="7"/><circle class="hole" cx="1170" cy="165" r="3"/>
+<circle class="pad" cx="1170" cy="260" r="7"/><circle class="hole" cx="1170" cy="260" r="3"/>
+<circle class="pad" cx="1080" cy="335" r="7"/><circle class="hole" cx="1080" cy="335" r="3"/>
+<circle class="pad" cx="300" cy="25" r="6"/><circle class="hole" cx="300" cy="25" r="2.5"/>
+<circle class="pad" cx="600" cy="25" r="6"/><circle class="hole" cx="600" cy="25" r="2.5"/>
+<circle class="pad" cx="900" cy="25" r="6"/><circle class="hole" cx="900" cy="25" r="2.5"/>
+<circle class="pad" cx="300" cy="335" r="6"/><circle class="hole" cx="300" cy="335" r="2.5"/>
+<circle class="pad" cx="600" cy="335" r="6"/><circle class="hole" cx="600" cy="335" r="2.5"/>
+<circle class="pad" cx="900" cy="335" r="6"/><circle class="hole" cx="900" cy="335" r="2.5"/>
+</g>
+<g id="components">
+<rect class="comp" x="90" y="100" width="34" height="14" rx="2"/><rect class="compEnd" x="90" y="100" width="7" height="14"/><rect class="compEnd" x="117" y="100" width="7" height="14"/>
+<rect class="comp" x="1076" y="100" width="34" height="14" rx="2"/><rect class="compEnd" x="1076" y="100" width="7" height="14"/><rect class="compEnd" x="1103" y="100" width="7" height="14"/>
+<rect class="comp" x="1060" y="200" width="14" height="34" rx="2"/><rect class="compEnd" x="1060" y="200" width="14" height="7"/><rect class="compEnd" x="1060" y="227" width="14" height="7"/>
+<text class="silk" x="88" y="94">R12</text><text class="silk" x="1074" y="94">C07</text><text class="silk" x="1082" y="222">L3</text>
+<text class="silk" x="34" y="34">U1 · GEEKPASCAL</text>
+<text class="silk" x="1166" y="345" text-anchor="end">github.com/geekpascal</text>
+</g>
+<g id="chip">
+<g class="pin">
+<rect x="438" y="137" width="14" height="6" rx="1"/><rect x="438" y="162" width="14" height="6" rx="1"/><rect x="438" y="187" width="14" height="6" rx="1"/><rect x="438" y="212" width="14" height="6" rx="1"/>
+<rect x="748" y="137" width="14" height="6" rx="1"/><rect x="748" y="162" width="14" height="6" rx="1"/><rect x="748" y="187" width="14" height="6" rx="1"/><rect x="748" y="212" width="14" height="6" rx="1"/>
+<rect x="517" y="98" width="6" height="14" rx="1"/><rect x="597" y="98" width="6" height="14" rx="1"/><rect x="677" y="98" width="6" height="14" rx="1"/>
+<rect x="517" y="248" width="6" height="14" rx="1"/><rect x="597" y="248" width="6" height="14" rx="1"/><rect x="677" y="248" width="6" height="14" rx="1"/>
+</g>
+<rect class="chipS" x="458" y="120" width="300" height="140" rx="12"/>
+<rect class="chip" x="450" y="110" width="300" height="140" rx="12"/>
+<rect class="chipTop" x="450" y="110" width="300" height="140" rx="12"/>
+<circle cx="470" cy="128" r="4" fill="#2A3B33"/>
+<circle class="led" cx="706" cy="128" r="3.5"/><circle class="led d2" cx="718" cy="128" r="3.5"/><circle class="led d4" cx="730" cy="128" r="3.5"/>
+<text class="name" x="600" y="170" text-anchor="middle">VICTOR PASCAL DIKE</text>
+<text class="tag" x="478" y="206">&gt; full-stack AI engineer</text>
+<clipPath id="chipClip"><rect x="455" y="185" width="290" height="30"/></clipPath>
+<g clip-path="url(#chipClip)"><g class="cover"><rect x="476" y="189" width="300" height="24" fill="#0A0F0D"/><rect class="cur" x="476" y="192" width="9" height="18"/></g></g>
+<text x="600" y="238" text-anchor="middle" fill="#5B6B63" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" letter-spacing="2">ECE × AI · GO · PYTHON · TS</text>
+</g>
+</svg>
