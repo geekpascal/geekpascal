@@ -13,7 +13,12 @@
 
 ### `> whoami`
 
-Hi 👋, I'm **Victor Pascal Dike**, an Electronics & Computer Engineer and full-stack AI engineer. I like building things from the circuit up: firmware and signals at one end, agents and products at the other. I keep learning and contributing to communities along the way.
+I'm **Victor Pascal Dike**, a full-stack AI engineer and technical founder. I build production software end to end, from architecture to deployment.
+
+- **Shipped:** e-commerce, marketing automation, EV infrastructure and AI talent platforms
+- **Build with:** Python, TypeScript, React, Next.js and modern cloud pipelines
+- **Community:** I run hands-on AI workshops and build event platforms for large crowds
+- **More:** [pascal.skmrt.com](https://pascal.skmrt.com) · [vipascal99@gmail.com](mailto:vipascal99@gmail.com)
 
 ### `> cat stack.txt`
 
