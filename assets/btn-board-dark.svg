@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="236" height="40" viewBox="0 0 236 40" role="img" aria-label="Explore the 3D board">
+<title>Explore the 3D board</title>
+<style>
+.l{font:700 13px ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;fill:#07130E}
+.ar{animation:n 1.8s ease-in-out infinite}
+@keyframes n{0%,100%{transform:translateX(0)}50%{transform:translateX(3px)}}
+@media (prefers-reduced-motion:reduce){.ar{animation:none}}
+</style>
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#6CFFC8"/><stop offset="1" stop-color="#3DFFB4"/>
+</linearGradient>
+</defs>
+<rect x="0.5" y="0.5" width="235" height="39" rx="19.5" fill="url(#g)" stroke="#2BD99A"/>
+<rect x="18" y="1.5" width="200" height="1" rx="0.5" fill="#FFFFFF" opacity=".55"/>
+<g fill="none" stroke="#07130E" stroke-width="1.6" stroke-linecap="round">
+<rect x="19" y="14" width="12" height="12" rx="2"/>
+<path d="M22 11.5v2.5M28 11.5v2.5M22 26v2.5M28 26v2.5M16.5 17h2.5M16.5 23h2.5M31 17h2.5M31 23h2.5"/>
+</g>
+<rect x="23" y="18" width="4" height="4" rx="1" fill="#07130E"/>
+<text class="l" x="42" y="24.5" textLength="158" lengthAdjust="spacing">Explore the 3D board</text>
+<g class="ar"><path d="M206 20h12M213 15l5 5-5 5" fill="none" stroke="#07130E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>

@@ -7,8 +7,16 @@
 </a>
 
 <p align="center">
-  <a href="https://geekpascal.github.io"><img alt="Enter the 3D board" src="https://img.shields.io/badge/enter_the_3D_board-%E2%86%92-3DFFB4?style=for-the-badge&labelColor=0C1F17"></a>
-  <a href="https://github.com/geekpascal/spinui-web"><img alt="SpinUI" src="https://img.shields.io/badge/building-SpinUI-E8A33D?style=for-the-badge&labelColor=0C1F17"></a>
+  <a href="https://geekpascal.github.io"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-board-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/btn-board-light.svg">
+    <img alt="Explore the 3D board" src="./assets/btn-board-dark.svg" height="40">
+  </picture></a>&nbsp;
+  <a href="https://github.com/geekpascal/spinui-web"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-spinui-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/btn-spinui-light.svg">
+    <img alt="Now building SpinUI" src="./assets/btn-spinui-dark.svg" height="40">
+  </picture></a>
 </p>
 
 ### `> whoami`
